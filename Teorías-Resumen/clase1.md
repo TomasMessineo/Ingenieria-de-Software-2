@@ -1,227 +1,216 @@
-
 # Resumen Teoría - Ingeniería de Software 2 | Clase 1
 
-**Proceso de Software:** Es un conjunto de actividades y resultados asociados que producen un producto de software.
-**Modelo:** Es una representación abstracta de un proceso de software.
+**Proceso de Software:** Conjunto de actividades interrelacionadas y sus resultados asociados que, en conjunto, tienen como fin producir un producto de software.
 
+**Modelo de Proceso:** Representación abstracta y simplificada de un proceso de software. Permite entender, comunicar y razonar sobre cómo se desarrolla el software sin necesidad de describir cada detalle de implementación.
+
+---
 
 ## Comunicación
 
-**¿Cómo comunicar?**
-La comunicación es el proceso más importante de la interacción humana, una necesidad personal y la forma mas completa de crear la realidad.
-Las personas comunicamos constantemente, tanto con las palabras (comunicación verbal) como con nuestra actitud y comportamiento (comunicación no verbal).
+La comunicación es considerada el proceso más importante en la interacción humana. Es tanto una necesidad personal como la herramienta más poderosa para construir y compartir la realidad entre personas.
+
+Las personas nos comunicamos de forma permanente a través de dos canales:
+- **Comunicación verbal:** el contenido explícito de lo que decimos con palabras.
+- **Comunicación no verbal:** los mensajes que transmitimos mediante nuestra actitud, gestos, expresiones y comportamiento general.
+
+Ambos canales actúan en simultáneo y se complementan. Ignorar uno de ellos implica perder parte del mensaje.
+
+---
 
 ## Elicitación de Requisitos
 
-**Elicitación:** Proceso de adquirir (sonsacar) todo el conocimiento relevante necesario para producir un modelo de requerimientos de un dominio de problema
+**Elicitación:** Proceso sistemático de adquirir todo el conocimiento relevante necesario para producir un modelo de requerimientos de un dominio de problema. En términos simples, es la etapa en la que el equipo de desarrollo "extrae" información del cliente y los usuarios para entender qué necesitan que haga el sistema.
 
-**Elicitación de Requerimientos - Objetivos:**
-* Conocer el dominio del problema para poder comunicarse con clientes y usuarios y entender sus necesidades
-* Comnocer el sistema actual (manual o informatizado)
-* Identificar las necesidades, tanto explícitas como implícitas, de clientes y usuarios y sus expectativas sobre el sistema a desarrollar.
+### Objetivos de la Elicitación
 
-**Muestreo de la documentación, los formularios y los datos existentes:**
-Se puede obtener información importante pidiendo documentación existente.
-¿Qué tipo de documentos pueden enseñar algo sobre el sistema? -> Organigrama (identificar el propietario, usuarios claves), memos, notas internas, minutas, registros contables, solicitudes de proyectos de sistemas de información anteriores
-La documentación permite conocer el historial que origina el proyecto.
+- Comprender el **dominio del problema** para poder comunicarse fluidamente con clientes y usuarios, y entender sus necesidades reales.
+- Conocer el **sistema actual**, ya sea manual o informatizado, para identificar sus limitaciones y oportunidades de mejora.
+- Identificar las **necesidades explícitas e implícitas** de clientes y usuarios, así como sus expectativas respecto al sistema a desarrollar.
 
-**Observación del ambiente de trabajo:**
-El analista se convierte en observador de las personas y actividades con el objeto de aprender acerca del sistema.
-Lineamientos de la observación:
-* Determinar quién y cuándo será observado
-* Obtener el permiso de la persona y explicar el por qué será observado
-* Mantener bajo perfil
-* Tomar nota de lo observado
-* Revisar las notas con la persona apropiada
-* No interrumpir a la persona en su trabajo
+> Las necesidades implícitas son aquellas que el usuario da por sentadas y no menciona espontáneamente, pero que esperará encontrar en el sistema.
 
-**Visitas al sitio:**
-Las visitas al sitio de trabajo sirven para:
-* Investigar el dominio del problema
-* Patrones de soluciones (mismo problema en otra organización)
-* Revistas especializadas
-* Buscar problemas similares en internet
-* Consultar otras organizaciones
+### Técnicas de Elicitación
 
-**Entrevistas:**
-Lo importante que hay que tener en cuenta antes de llevar a cabo una entrevista a un cliente:
-* *Leer los antecedentes:* Revisar la información previa para obtener contexto.
-* *Prestar atención al lenguaje:* Asegurar un vocabulario compartido con el entrevistado.
-* *Establecer objetivos de entrevista:* Definir metas claras para la entrevista.
-* *Seleccionar entrevistados:* Elegir participantes adecuados para la entrevista.
-* *Planificar entrevista:* Organizar los detalles logísticos de la entrevista.
-* *Preparar preguntas:* Diseñar preguntas efectivas y neutrales.
-* *Definir guión de entrevista:* Crear un guión estructurado para la entrevista.
+#### Muestreo de documentación, formularios y datos existentes
 
-Las entrevistas pueden ser inductivas (piramidal), deductivas (embudo) o una combinación de ambas (diamante)
+Una fuente valiosa de información es la documentación que ya existe en la organización. Solicitarla permite conocer el historial que originó el proyecto y entender el contexto antes de hablar con las personas.
 
-**Algunas técnicas de elicitación de requerimientos:**
-* JRP - Planeación Conjunta de Requerimientos.
-* Brainstorming -> Técnica utilizada para generar ideas al alentar a los participantes para que ofrezcan tantas ideas como sea posible, en un corto tiempo, sin ningún análisis hasta que se hayan agotado las ideas.
+Tipos de documentos útiles:
+- **Organigramas:** permiten identificar al propietario del sistema y a los usuarios clave.
+- **Memos, notas internas y minutas:** reflejan decisiones y comunicaciones previas.
+- **Registros contables:** revelan flujos de información y procesos críticos.
+- **Solicitudes de proyectos de sistemas de información anteriores:** ayudan a entender qué se intentó hacer antes y por qué.
+
+#### Observación del ambiente de trabajo
+
+El analista adopta el rol de observador de las personas y actividades para aprender cómo funciona el sistema en la práctica. Muchas veces lo que las personas hacen difiere de lo que dicen que hacen, por lo que la observación directa es invaluable.
+
+Lineamientos para una buena observación:
+- Determinar **quién y cuándo** será observado.
+- Obtener el **permiso** de la persona y explicarle el motivo de la observación.
+- Mantener un **bajo perfil** para no alterar el comportamiento natural.
+- **Tomar notas** detalladas de lo observado.
+- **Revisar las notas** con la persona apropiada para validar lo registrado.
+- **No interrumpir** a la persona mientras realiza su trabajo.
+
+#### Visitas al sitio
+
+Consiste en visitar el lugar de trabajo del cliente u organizaciones similares para:
+- Investigar el dominio del problema en su contexto real.
+- Identificar **patrones de soluciones**: si otra organización tuvo el mismo problema, puede que ya exista una solución aplicable.
+- Complementar con fuentes externas: revistas especializadas, búsquedas en internet, consulta con otras organizaciones.
+
+#### Entrevistas
+
+Son una de las técnicas más utilizadas. Antes de llevar a cabo una entrevista con un cliente, es fundamental prepararse adecuadamente:
+
+- **Leer los antecedentes:** revisar la información previa disponible para llegar con contexto.
+- **Prestar atención al lenguaje:** asegurarse de compartir el vocabulario con el entrevistado, evitando tecnicismos innecesarios o malentendidos.
+- **Establecer objetivos:** definir con claridad qué se espera obtener de la entrevista.
+- **Seleccionar entrevistados:** elegir cuidadosamente a las personas más adecuadas según el objetivo.
+- **Planificar la entrevista:** organizar los aspectos logísticos (lugar, horario, duración).
+- **Preparar preguntas:** diseñar preguntas efectivas, neutrales y que no induzcan respuestas.
+- **Definir un guión:** estructurar el orden y flujo de la entrevista para aprovechar bien el tiempo.
+
+Según su estructura, las entrevistas pueden ser:
+- **Inductivas (piramidal):** se comienza con preguntas específicas y se avanza hacia lo general.
+- **Deductivas (embudo):** se comienza con preguntas generales y se va cerrando hacia lo específico.
+- **Combinadas (diamante):** combinan ambos enfoques, comenzando de forma específica, ampliando y volviendo a cerrar.
+
+#### Otras técnicas
+
+- **JRP (Planeación Conjunta de Requerimientos):** técnica estructurada que reúne a desarrolladores, usuarios y clientes para definir los requerimientos de forma colaborativa.
+- **Brainstorming:** técnica de generación de ideas en la que se alienta a los participantes a proponer la mayor cantidad posible de ideas en poco tiempo, sin análisis ni crítica hasta que se agoten las propuestas. Favorece la creatividad y la participación.
+
+---
 
 ## Requerimientos
 
-**Requerimientos funcionales:** Definen el comportamiento y las tareas del sistema.
-**Requerimientos no funcionales:** Describen atributos deseables como el rendimiento y la usabilidad.
+**Requerimientos funcionales:** Definen el comportamiento del sistema, es decir, qué tareas debe realizar y cómo debe responder ante determinadas entradas o situaciones.
 
-**Especificación del sistema:** 
-Es un documento, también denominado ConOps, y normalizado en el estándar IEEE Std. 1362-1998.
-Está dirigido a los usuarios, este documento describe características de un sistema propuesto, *desde el punto de vista del usuario*.
-La descripción del sistema es el medio de comunicación que recoge la visión general, cualitativa y cuantitativa de las características del sistema; compartido por la parte cliente y desarrolladora.
+**Requerimientos no funcionales:** Describen atributos de calidad del sistema, como el rendimiento, la seguridad, la usabilidad o la portabilidad. No describen *qué* hace el sistema, sino *cómo* lo hace o bajo qué condiciones debe operar.
 
-**Descripción del sistema - IEEE 1362:**
-Ofrece un formato y contenidos para la confección de las descripciones de sistema en los desarrollos y modificaciones de sistemas.
-El estándar no especifica técnicas exactas, sino que proporciona las líneas generales que deben respetare. Es una guía de referencia.
-El estándar identifica los elementos que al menos debe incluir una descripción del sistema. El usuario puede incorporar otros elementos, agregando cláusulas y sub-cláusulas.
+---
 
-**Requerimientos del software:**
-* Documento, también denominado *SRS (ERS)*, y normalizado en el estándar IEEE Std. 830-1998.
-* Un documento SRS es la especificación de las funciones que realiza un determinado producto de software, programa o conjunto de programas en un determinado entorno.
-* El documento de especificación de requisitos puede desarrollarlo personal representativo de la parte desarrolladora, o de la parte cliente; aunque es aconsejable la intervención de ambas partes.
+### Especificación del Sistema (ConOps) — IEEE Std. 1362-1998
 
-* *Alcance del SRS:* Brindar una colección de buenas prácticas para escribir especificaciones de requerimientos de software (SRS). Se describen los contenidos y las cualidades de una buena especificación de requerimientos.
-* *Naturaleza del SRS:* El SRS es una especificación para un producto de software particular. El SRS es escrito por uno o más representantes del equipo de desarrollo y uno o mas representantes de la parte cliente o ambos.
-* *Ambiente del SRS:* El software puede contener toda la funcionalidad del proyecto o puede ser parte de un sistema más grande. En el último caso habrá un SRS que declarará las interfaces entre el sistema y su software desarrollado, y pondrá qué función externa y requerimientos de funcionalidad tiene con el software desarrollado.
+El documento de especificación del sistema, también conocido como **ConOps** (*Concept of Operations*), está dirigido a los usuarios y describe las características del sistema propuesto **desde su punto de vista**.
 
-`Características de un buen SRS:`
+Su propósito es servir como medio de comunicación entre la parte cliente y la parte desarrolladora, recogiendo de forma cualitativa y cuantitativa la visión general del sistema que ambas partes comparten.
 
-* *Correcto:* Un SRS es correcto si, y sólo si, cada requisito declarado se encuentra en el software.
-* *No ambiguo:* Un SRS es inequívoco si, y solo sí, cada requisito declarado tiene sólo una interpretación.
-* *Completo:* Un SRS está completo si, y sólo sí, se reconoce cualquier requisito externo impuesto por una especificación del sistema.
-* *Consistente:* Consistencia interior. Si un SRS no está de acuerdo con algún documento del nivel superior, como una especificación de requerimientos, no es consistente.
-* *Priorizado:* Un SRS es priorizado por la importancia de sus requerimientos  particulares.
-* *Comprobable* Un SRS es comprobable si, y solo sí, cada requisito es comprobable. Un requisito es comprobable si existe algún proceso con el que una persona o máquina puede verigicar que el producto del software reúne el requisito. **Cualquier requisito ambiguo NO es comprobable**.
-* *Modificable:* Un SRS es modificable si, y sólo si, su estructura y estilo son tales que puede hacerse cualquier cambio a los requerimientos fácilmente, completamente y de forma consistente mientras conserva la estructura y estilo. 
-* *Trazable:* Un SRS es trazable si existe claridad del origen de cada requerimiento y permite su trazabilidad hacia los requerimientos para futuros desarrollos. Hacia adelante y hacia `atrás. 
+El estándar **IEEE 1362** proporciona un formato y contenidos sugeridos para elaborar estas descripciones. No impone técnicas específicas, sino que ofrece lineamientos generales y define los elementos mínimos que debe contener el documento. El usuario puede incorporar elementos adicionales según las necesidades del proyecto.
 
-`Consideraciones para un buen SRS:`
+---
 
-* *Preparación conjunta:* El SRS se debe preparar en conjunto con las partes intervinientes para lograr un buen acuerdo entre las partes.
-* *Evolución:* El SRS debe evolucionar conjuntamente con el software, registrando los cambios, los responsables y aceptación de los mismos.
-* *Prototipos:* El uso de prototipos se utiliza frecuentemente para la definición de requerimientos.
-* *Diseño incorporado:* El SRS puede incorporar los atributos o funciones externos al sistema, en particular las que describen el diseño para interactuar entre los subsistemas.
-* *Requerimientos incorporados:* Los detalles particulares de los requerimientos son anexados como documentos externos (CU, Plan de proyecto, Plan de aseguramiento de la calidad, etc.).
+### Requerimientos del Software (SRS) — IEEE Std. 830-1998
 
-`Partes de un SRS:`
+El documento de especificación de requerimientos de software, conocido como **SRS** (*Software Requirements Specification*) o **ERS**, especifica las funciones que debe cumplir un producto de software en un determinado entorno.
 
-1	INTRODUCCIÓN	
-1.1	Propósito	
-1.2	Alcance	
-1.3	Referencias	
-2	DESCRIPCIÓN GENERAL	
-2.1	Perspectiva del producto	
-2.2	Funcionalidad del producto	
-2.3	Características de los usuarios	
-2.4	Evolución previsible del sistema	
-3	REQUISITOS NO FUNCIONALES	
-3.1	Requisitos de rendimiento	
-3.2	Seguridad
-3.3	Portabilidad
-4	MANTENIMIENTO
-5	APÉNDICES	
+Puede ser elaborado por representantes del equipo de desarrollo, del cliente, o —lo más recomendable— por ambas partes en conjunto.
 
-1. Introducción:
-1.1 Propósito
-Se define el propósito del documento  y se especifica a quién va dirigido el documento
-1.2 Alcance o ámbito del sistema
-Se da un nombre al futuro sistema . Se explica  lo que el sistema hará y lo que no hará.
-Se describen los beneficios, objetivos y metas que se espera alcanzar con el futuro sistema
-1.3 Referencias 
-Se presenta una lista completa de todas las referencias de los documentos mencionados o utilizados para escribir el SRS. 
-Identificar cada documento por el título, número de reporte, fecha y publicación. Y las fuentes de las referencias de donde se obtuvieron. 
+#### Aspectos clave del SRS
 
-2. Descripción general:
-Esta sección del SRS debe describir los factores generales que afectan el producto y sus requerimientos. No declara los requerimientos específicos. Los que se definen en detalle en Sección 3 del SRS.
+- **Alcance:** Brindar una colección de buenas prácticas para escribir especificaciones de requerimientos. Describe los contenidos y cualidades que debe tener un buen SRS.
+- **Naturaleza:** Es una especificación para un producto de software particular, redactada por uno o más representantes del equipo de desarrollo y/o del cliente.
+- **Ambiente:** El software puede ser un sistema completo o parte de uno mayor. En este último caso, el SRS debe declarar las interfaces entre el sistema y su software, y especificar qué funciones externas se requieren.
 
-Esta sección normalmente consiste en:
-* Perspectiva del producto
-* Funcionalidad del producto
-* Características de los usuarios
-* Evoluciones previsibles del sistema
+#### Características de un buen SRS
 
-2.1. Perspectiva del producto
-Si el producto es independiente y totalmente autónomo, debe declararse que así es. 
-Si el SRS define un producto que es un componente de un sistema más grande entonces se debe relacionar los requerimientos de ese sistema más grande a la funcionalidad del software y debe identificar las interfaces entre ese sistema y el software.
+| Característica | Descripción |
+|---|---|
+| **Correcto** | Cada requisito declarado está efectivamente presente en el software. |
+| **No ambiguo** | Cada requisito tiene una única interpretación posible. |
+| **Completo** | Reconoce cualquier requisito externo impuesto por la especificación del sistema. |
+| **Consistente** | No contradice otros documentos del nivel superior, como la especificación de requerimientos. |
+| **Priorizado** | Los requerimientos están ordenados según su importancia relativa. |
+| **Comprobable** | Existe un proceso mediante el cual una persona o máquina puede verificar que el software cumple cada requisito. **Todo requisito ambiguo es, por definición, no comprobable.** |
+| **Modificable** | Su estructura y estilo permiten realizar cambios de forma fácil, completa y consistente. |
+| **Trazable** | El origen de cada requerimiento es claro, y es posible seguirlo tanto hacia atrás (hacia su origen) como hacia adelante (hacia desarrollos futuros). |
 
-2.2. Funcionalidad del producto 
-Se debe presentar un resumen de las funciones del futuro sistema.
-Las funciones deberán mostrarse de forma organizada, y pueden utilizarse gráficos, siempre que reflejen las relaciones entre funciones y no el diseño del sistema.
+#### Consideraciones para un buen SRS
 
-2.3. Características de los usuarios
-Se deben describir las características generales de los usuarios intencionales del producto que incluye nivel educativo, experiencia, y la especialización técnica. 
+- **Preparación conjunta:** El SRS debe elaborarse con la participación de todas las partes para lograr un acuerdo genuino.
+- **Evolución:** Debe evolucionar junto con el software, registrando los cambios realizados, sus responsables y su aprobación.
+- **Prototipos:** El uso de prototipos es una práctica frecuente para validar y precisar los requerimientos durante su definición.
+- **Diseño incorporado:** Puede incluir atributos o funciones externas al sistema, especialmente las que describen cómo interactúan los subsistemas entre sí.
+- **Requerimientos incorporados:** Los detalles particulares de los requerimientos se anexan como documentos externos (casos de uso, plan de proyecto, plan de aseguramiento de la calidad, etc.).
 
-2.4. Evoluciones previsibles del sistema
-Se identifican requerimientos que serán implementados en futuras versiones
+#### Estructura del SRS
 
-3. Requisitos no funcionales
+**1. Introducción**
+- **1.1 Propósito:** Define el propósito del documento y especifica a quién va dirigido.
+- **1.2 Alcance:** Asigna un nombre al futuro sistema, describe qué hará y qué no hará, y detalla los beneficios, objetivos y metas esperados.
+- **1.3 Referencias:** Lista completa de todos los documentos mencionados o utilizados, identificados por título, número de reporte, fecha y fuente.
 
-Esta sección debe contener todos los requerimientos no funcionales del software a un nivel de detalle para permitirles a los diseñadores diseñar el sistema, y a los auditores probar que el sistema satisface esos requerimientos.
+**2. Descripción General**
 
-3.1 Requisitos de rendimiento
-Requerimientos relacionados con la carga que se espera que soporte el sistema. Por ejemplo, nº de terminales, nº de usuarios simultáneamente conectados, etc.
-Todos estos requerimientos deben ser mensurables. Por ejemplo, indicando “el 95% de las transacciones deben realizarse en menos de 1 segundo”, en lugar de “los operadores no deben esperar a que se complete la transacción”.
+Describe los factores generales que afectan al producto y sus requerimientos, sin declarar requerimientos específicos (eso se hace en la sección 3). Incluye:
 
-3.2 Seguridad
-Especificación de elementos que protegerán al software de accesos, usos y sabotajes maliciosos, así como de modificaciones o destrucciones maliciosas o accidentales. 
-Los requerimientos pueden especificar: Empleo de técnicas criptográficas, Registro de ficheros con “logs” de actividad,  Asignación de determinadas funcionalidades a determinados módulos, Restricciones de comunicación entre determinados módulos, Comprobaciones de integridad de información crítica.
+- **2.1 Perspectiva del producto:** Si el producto es autónomo, se declara como tal. Si es parte de un sistema mayor, se relacionan los requerimientos de ese sistema con la funcionalidad del software y se identifican sus interfaces.
+- **2.2 Funcionalidad del producto:** Resumen organizado de las funciones del sistema. Puede incluir gráficos que reflejen relaciones entre funciones, siempre que no representen el diseño del sistema.
+- **2.3 Características de los usuarios:** Descripción del perfil de los usuarios previstos: nivel educativo, experiencia y especialización técnica.
+- **2.4 Evoluciones previsibles del sistema:** Requerimientos que se implementarán en versiones futuras del sistema.
 
-3.3 Portabilidad
-Especificación de atributos que debe presentar el software para facilitar su traslado a otras plataformas u entornos. 
-Pueden incluirse: % componentes dependientes del servidor. % código dependiente del servidor. Uso de un determinado lenguaje por su portabilidad. Uso de un determinado compilador o plataforma de desarrollo. Uso de un determinado sistema operativo.
+**3. Requisitos No Funcionales**
 
-4. Mantenimiento
+Contiene los requerimientos no funcionales con el nivel de detalle suficiente para que los diseñadores puedan diseñar el sistema y los auditores puedan verificar su cumplimiento.
 
-* Identificación del tipo de mantenimiento necesario del sistema. 
-* Especificación de quién debe realizar las tareas de mantenimiento. Por ejemplo, usuarios o un desarrollador.
-* Especificación de cuándo debe realizarse las tareas de mantenimiento. Por ejemplo, generación de estadísticas de acceso semanales y mensuales.
+- **3.1 Requisitos de rendimiento:** Requerimientos relacionados con la carga esperada del sistema (número de terminales, usuarios simultáneos, tiempos de respuesta, etc.). Deben ser **mensurables**: por ejemplo, "el 95% de las transacciones deben completarse en menos de 1 segundo", en lugar de "los operadores no deben esperar".
+- **3.2 Seguridad:** Especificaciones para proteger el software ante accesos no autorizados, usos indebidos, sabotajes o modificaciones maliciosas o accidentales. Puede incluir: técnicas criptográficas, registros de actividad (*logs*), restricciones de comunicación entre módulos, y comprobaciones de integridad de información crítica.
+- **3.3 Portabilidad:** Atributos que debe presentar el software para facilitar su traslado a otras plataformas o entornos. Puede incluir porcentaje de componentes dependientes del servidor, lenguaje de programación utilizado por su portabilidad, compilador o sistema operativo elegido, entre otros.
 
-5. Apéndices
-Pueden contener todo tipo de información relevante para la SRS pero que, propiamente, no forme parte de la SRS.
-Por ejemplo: Casos de uso o Historias de usuario
+**4. Mantenimiento**
 
-## Comunicación del proyecto (video tipo Elevator Pitch)
+- Identificación del tipo de mantenimiento necesario.
+- Especificación de quién debe realizarlo (usuarios o un desarrollador externo).
+- Especificación de cuándo debe realizarse (por ejemplo, generación de estadísticas de acceso semanales y mensuales).
 
-**Elevator Pitch:** 
-¿Qué es lo primero que debe hacerse para arrancar la presentación de la idea/proyecto?
-¿Cómo se ofrece el proyecto?
-¿Cómo sugiere el video que se consiga el financiamiento?
-¿Cómo se sugiere continuar la presentación del proyecto?
+**5. Apéndices**
 
-Un “elevator pitch” es un mensaje corto de aproximadamente un minuto de duración para contar tu proyecto de manera diferenciadora.
+Contiene información relevante para el SRS que no forma parte del cuerpo principal del documento. Por ejemplo: casos de uso, historias de usuario, diagramas complementarios.
 
-¿Cómo hacer un Elevator pitch?
-* Afirmación o pregunta sorprendente para llamar la atención. Describir el problema o necesidad en el mercado.
-* Presentación: contar quién eres. Introducir al presentador y al proyecto.
-* Problemas o necesidades que cubres. Explciar como el proyecto resuelve el problema
-* ¿Qué soluciones aportas? Destacar lo que hace única la solución.
-* ¿Qué beneficio principal obtiene la gente contigo? Definir el público objetivo para el proyecto.
-* ¿Por qué tu proyecto es el idóneo? ¿Por qué elegirlos?
-* Termina con una llamada a la acción final Invitar a la audiencia a participar más.
+---
 
-**Tips para elaborar el guión:**
-1. Investigación: Conocer a tu audiencia y adaptar el mensaje.
-2. Estructuración: Organizar la información de forma lógica.
-3. Claridad: Evitar tecnicismos para facilitar la comprensión.
-4. Ejemplos: Incorporar cifras y casos prácticos para credibilidad.
-5. Ensayo: Practicar y ajustar el discurso según la audiencia.
-6. Control: Mantener la presentación dentro del tiempo estimado.
+## Comunicación del Proyecto — Elevator Pitch
 
-**Presentación oral en vivo - Consejos:**
-* Lenguaje corporal y entonación
-* Adaptabilidad
-* Claridad en el mensaje
-* Demostración de compromiso
-Estos puntos harán que la presentación oral sea EFECTIVA.
+Un **Elevator Pitch** es una presentación breve —aproximadamente un minuto— diseñada para comunicar una idea o proyecto de forma clara, concisa y diferenciadora. El nombre hace referencia a la idea de poder explicar tu proyecto durante el tiempo que dura un viaje en ascensor.
 
-**Algunos tips más para el video grabado:**
+### Estructura sugerida
 
-Comunicación NO verbal:
+1. **Apertura impactante:** comenzar con una afirmación sorprendente o una pregunta que capture la atención e introduzca el problema o necesidad en el mercado.
+2. **Presentación:** contar quién eres e introducir el proyecto.
+3. **Problema:** explicar el problema o necesidad que el proyecto viene a resolver.
+4. **Solución:** describir cómo el proyecto resuelve ese problema y qué lo hace único.
+5. **Propuesta de valor:** explicar cuál es el beneficio principal que obtiene el público objetivo.
+6. **Diferencial:** argumentar por qué este proyecto es la mejor opción disponible.
+7. **Llamada a la acción:** cerrar invitando a la audiencia a participar, invertir o continuar la conversación.
 
-* La / las personas que aparecen en el video deben sonreir.
-* Utilizar los dedos para contar ideas o puntos importantes.
-* Mostrar y/o mover las manos en  referencia a lo que se está contando.
+### Tips para elaborar el guión
 
-Referido a lo verbal:
+1. **Investigación:** conocer a la audiencia y adaptar el mensaje a sus intereses y lenguaje.
+2. **Estructuración:** organizar la información de forma lógica y progresiva.
+3. **Claridad:** evitar tecnicismos para facilitar la comprensión por parte de cualquier oyente.
+4. **Ejemplos:** incorporar cifras concretas y casos prácticos para dar credibilidad al discurso.
+5. **Ensayo:** practicar repetidamente y ajustar el discurso según la retroalimentación obtenida.
+6. **Control del tiempo:** mantener la presentación dentro del tiempo estimado sin apresurarse ni extenderse.
 
-* Deben poner diferentes énfasis en la voz para lograr comunicar efectivamente y resaltar cosas.
-* Analizar cuándo modificar la voz y cuando utilizar gestos no verbales.
+### Presentación oral en vivo
+
+Para que una presentación oral sea efectiva, es necesario trabajar sobre cuatro aspectos clave:
+
+- **Lenguaje corporal y entonación:** la postura, los gestos y la variación en la voz refuerzan el mensaje verbal.
+- **Adaptabilidad:** ajustar el discurso en tiempo real según las reacciones de la audiencia.
+- **Claridad en el mensaje:** asegurarse de que la idea principal quede siempre bien definida.
+- **Demostración de compromiso:** transmitir convicción y entusiasmo genuino por el proyecto.
+
+### Tips adicionales para el video grabado
+
+**Comunicación no verbal:**
+- Sonreír transmite confianza y genera una mejor conexión con quien mira el video.
+- Usar los dedos para enumerar ideas o puntos importantes ayuda a estructurar visualmente el mensaje.
+- Acompañar el relato con movimientos de manos refuerza y complementa lo que se está diciendo.
+
+**Comunicación verbal:**
+- Variar el énfasis en la voz permite resaltar los puntos más importantes y mantener la atención.
+- Es importante analizar en qué momentos conviene modificar el tono de voz y en cuáles resulta más efectivo apoyarse en gestos no verbales.
